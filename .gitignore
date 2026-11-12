@@ -1,0 +1,55 @@
+# Keil / ARM 编译中间文件和固件产物
+*.o
+*.obj
+*.d
+*.crf
+*.lst
+*.dep
+*.lnp
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.tra
+*.plg
+*.__i
+*.build_log.htm
+
+# Keil 个人界面配置和工程备份
+# 保留 .uvprojx、.uvoptx、RTE 和 DebugConfig，供工程共享使用。
+*.uvgui.*
+*.uvguix.*
+*.bak
+*.Bak
+*.saved_uv4
+
+# 编译输出目录（当前工程输出到根目录 List）
+obj/
+Objects/
+List/
+Listings/
+Output/
+
+# J-Link 本地调试日志和配置
+JLinkLog*.txt
+JLinkSettings.ini
+
+# 本机 VS Code 路径配置和索引缓存；其他共享配置仍可提交
+/.vscode/c_cpp_properties.json
+/.vscode/ipch/
+/.cache/clangd/
+
+# 本地构建日志和辅助工具临时目录
+/build_log*.txt
+/.codex_tmp/
+/.tmp_ppt_flowchart/
+
+# 编辑器临时文件和操作系统杂项
+*.tmp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
